@@ -12,7 +12,7 @@ Each day I will add my review and what these companies message are to the world.
 
 My name is Mike and I am the founder of De Beste VPN I studied journalism at the VU in Amsterdam where my interest was in the internet and everything that has to do with it.
 
-As a journalist I fight for the freedom of the press and the right to freedom of expression. After completing my studies, it was immediately clear that these freedoms are not self-evident, especially on the Internet.
+As a journalist I fight for the freedom of the press and the right to freedom of expression. After completing my studies, it was immediately clear that these freedoms are not self-evident, especially on the Internet. Also Mike added some information to help you understand about VPNS just need to [click here ](https://github.com/Tech-inmotion/VPNTechguy/wiki/4-Reasons-to-Consider-Using-a-VPN)
 
 
 
