@@ -8,7 +8,7 @@ In 1996 I first heard about VPNs Virtual private network was created by the guy 
 Each day I will add my review and what these companies message are to the world.......
 
 
-De Beste VPN Brief History 
+## De Beste VPN Brief History 
 
 My name is Mike and I am the founder of De Beste VPN I studied journalism at the VU in Amsterdam where my interest was in the internet and everything that has to do with it.
 
